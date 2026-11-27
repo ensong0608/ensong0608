@@ -65,13 +65,3 @@ Building production web, mobile, and desktop software powered by **agentic AI wo
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### GitHub Snapshot
-
-<div align="center">
-
-[![Ensong's GitHub stats](https://github-readme-stats.vercel.app/api?username=ensong0608&show_icons=true&hide_border=true&bg_color=00000000&title_color=6366F1&icon_color=0EA5E9&text_color=94A3B8&include_all_commits=true&count_private=true)](https://github.com/ensong0608)
-
-</div>
